@@ -1,0 +1,12 @@
+{
+  "name": "crud-documentos-c",
+  "version": "1.0.0",
+  "description": "Prisma schema for Document CRUD",
+  "scripts": {
+    "db:push": "prisma db push"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "prisma": "^5.14.0"
+  }
+}

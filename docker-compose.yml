@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  app_c:
+    build: .
+    container_name: doc_crud_app
+    depends_on:
+      - postgres
+    network_mode: "host"
+
+  postgres:
+    image: postgres:15-alpine
+    container_name: doc_crud_postgres
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: adminpassword
+      POSTGRES_DB: document_db
+    ports:
+      - "5434:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  pgdata:

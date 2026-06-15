@@ -1,0 +1,23 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Documento {
+  id              Int       @id @default(autoincrement())
+  nome            String    @db.VarChar(255)
+  tipo            String    @db.VarChar(50)
+  responsavel     String    @db.VarChar(255)
+  data_insercao   DateTime  @default(now())
+  data_atualizacao DateTime @updatedAt
+  data_remocao    DateTime?
+  data_vencimento DateTime?
+  descricao       String?   @db.Text
+  ativo           Boolean   @default(true)
+
+  @@map("documento")
+}

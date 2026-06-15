@@ -1,0 +1,63 @@
+# ===========================================
+# Compilação C
+# ===========================================
+*.o
+*.a
+*.so
+*.exe
+*.out
+obj/
+
+# Binário gerado
+crud
+crud.exe
+
+# ===========================================
+# Node.js / Prisma
+# ===========================================
+node_modules/
+package-lock.json
+
+# Prisma generated client
+prisma/generated/
+prisma/*.db
+prisma/*.db-journal
+
+# ===========================================
+# Variáveis de ambiente
+# ===========================================
+.env
+.env.local
+.env.*.local
+
+# ===========================================
+# Docker
+# ===========================================
+docker-compose.override.yml
+
+# ===========================================
+# Sistema operacional
+# ===========================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ===========================================
+# Editores / IDEs
+# ===========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.tmp
